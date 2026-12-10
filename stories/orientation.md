@@ -72,6 +72,8 @@
     * Σκασμένες Πτέρνες - Natura Pharm.[Podia](https://www.podiafootcare.com/pproducts/skasmenes-pternes-krema-entatikis-frontidas/)
     * Ξηρά Σημεία - Pierre Fabre.[Avene.XeraCalm Balm](https://www.eau-thermale-avene.gr/p/xeracalm-a-d-baume-gia-anaplirosi-ton-lipidion-3282770114171-7044702c)
     * Ξηρά Σημεία - Pierre Fabre.[Dexeryl.Emollient Cream](https://www.dexeryl.com/en/p/dexeryl-emollient-cream-3573994006343-5e13c847)
+    * Ξηρά Σημεία - Vaseline.[Cocoa Butter](https://www.vaseline.com/us/en/p/vaseline-healing-jelly-cocoa-butter.html/00305210069275)
+    * Ξηρά Χείλη - LOreal.[LaRoche.Cicaplast Lip Balm](https://www.larocheposay.gr/cicaplast/cicaplast-lip-balm-gia-skasmena-xeilh)
 * Καθαρισμός Προσώπου - Johnson.[Face Care Daily Essentials (exfoliating wash)](https://www.hondoscenter.com/en/face-care-daily-essentials-gentle-cleansing-exfoliation-00100179848.html)
     * Καθαρισμός Προσώπου - LOreal.[LaRoche.Toleriane Foaming Double Cleanser](https://www.larocheposay.gr/toleriane/toleriane-foaming-double-cleanser-gia-euaisthhto-derma)
     * Καθαρισμός Προσώπου - Apivita.[Cleansing Creamy Foam](https://www.apivita.com/hellas/afros-katharismou-300ml-prosopo-matia-10-22-00-536.html)

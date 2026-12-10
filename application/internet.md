@@ -196,6 +196,7 @@ Chrome start with
       * [xxcancel](https://xxcancel.com/)
       * [twiiit](https://twiiit.com/)
       * [Nitter Instances](https://status.d420.de/)
+      * [xnotme](https://xnotme.com/)
     * [nitter is up again](https://xcancel.com/x) [[2](https://github.com/zedeus/nitter/wiki/Instances)]
     * [nitter is up again](https://nitter.lucabased.xyz/x)
     * [2025 nitter is up again](https://xcancel.com/x)

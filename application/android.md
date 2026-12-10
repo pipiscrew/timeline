@@ -26,6 +26,7 @@
 * Pull APK - [APK Saver](https://play.google.com/store/apps/details?id=com.sdkdevelopers.apksaver)  
 * Keepass - [KeePassDroid](https://play.google.com/store/apps/details?id=com.android.keepass)  
 * Youtube - [NewPipe](https://newpipe.net/)  
+* Call Recorder - [Cube](https://play.google.com/store/apps/details?id=com.catalinagroup.callrecorder) [[2](https://cubeacr.app/)] [[3](https://cubeapps.io/)]
 * Notes - [PocketPlan](https://github.com/estep248/PocketPlan)  
 * [Audio Recorder](https://github.com/Dimowner/AudioRecorder) - act like audio notes
 * [savewithfolio](https://savewithfolio.com/) - Pocket alternative
@@ -69,7 +70,7 @@
 * [Yuka](https://play.google.com/store/apps/details?id=io.yuka.android) - Food & Cosmetic Scanner, atm 12 supported [countries](https://help.yuka.io/l/en/article/v7vndx8ivc-availability-countries)
 * [iNaturalist](https://play.google.com/store/apps/details?id=org.inaturalist.android) - Record your observations > Share > Discuss
 * [Onlyrecipe](https://play.google.com/store/apps/details?id=com.nsqr.onlyrecipe)
-* [InteractiveBrokers](https://www.interactivebrokers.com/en/trading/ibkr-mobile.php) - stocks
+* [InteractiveBrokers](https://www.interactivebrokers.com/en/trading/ibkr-mobile.php) - stocks - best [stock](https://finance.yahoo.com/quote/BRK-B/)
 * [Lady Log - A period tracker](https://play.google.com/store/apps/details?id=earlyowlsoftware.justme.justme)
 * [TP-LINK UE300C - Use ethernet cable to connect to internet via USB-C](https://www.tp-link.com/us/home-networking/usb-converter/ue300c/)  
 
