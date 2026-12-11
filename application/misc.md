@@ -454,6 +454,13 @@ copy /b *.txt all.txt
 * backup folder contents with 7zip excluding file extensions & folder names
 > 7z.exe a c:\temp\backup.7z C:\Projects\Windows-DEV\\\*.* -r -x!\*.dll -x!\*.exe -xr!.vs -xr!.nuget -xr!.git -xr!bin -xr!obj -ppassword  
 
+* backup folder contents with 7zip excluding file extensions & folder names & use datetime for filename (2026)
+> set "stamp=%date:~10,4%-%date:~7,2%-%date:~4,2%-%time:~0,2%-%time:~3,2%-%time:~6,2%"  
+> set "stamp=%stamp: =0%"  
+> set path=C:\Program Files\7-Zip  
+> 7z.exe a "%~dp0%stamp%.7z" -r -x!*.dll -x!*.exe -x!*.7z -x!*.docx -x!*.xlsx -xr!.vs -xr!.nuget -xr!.git -xr!bin -xr!obj -xr!packages -xr!Reports  
+> pause  
+
 * copy files with parent folder  
 >when we have the c:\countries  
 >that contains   
